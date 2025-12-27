@@ -1,0 +1,19 @@
+<!-- app/views/schedules/_form.html.erb -->
+<%= form_with model: schedule do |f| %>
+  <%= f.label :title %>
+  <%= f.text_field :title %>
+
+  <%= f.label :start_date %>
+  <%= f.date_field :start_date %>
+
+  <%= f.label :end_date %>
+  <%= f.date_field :end_date %>
+
+  <%= f.label :all_day %>
+  <%= f.check_box :all_day %>
+
+  <%= f.label :memo %>
+  <%= f.text_area :memo %>
+
+  <%= f.submit %>
+<% end %>
